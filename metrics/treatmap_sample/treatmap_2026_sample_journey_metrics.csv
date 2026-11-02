@@ -1,0 +1,106 @@
+journeyId,journeyName,campaignId,campaignName,journeyNode,audience,sendDate,daysBeforeHalloween,country,segment,advertiserStatus,sends,delivered,uniqueOpens,uniqueClicks,clicksOpenedInApp,clicksOpenedInMobileWeb,conversionEvent,conversions,unsubscribes,complaints
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,US,Food & Bakery,active,113210,111039,50095,14435,7141,7294,treatMapPinAdded,3529,219,11
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,US,Food & Bakery,lapsed,137471,135125,56292,15311,7654,7657,treatMapPinAdded,3485,244,17
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,US,Food & Bakery,never,212009,208401,77757,18573,9916,8657,treatMapPinAdded,4163,361,24
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,US,Retail,active,95844,94304,41181,10513,5607,4906,treatMapPinAdded,2546,187,11
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,US,Retail,lapsed,108771,107311,42361,10670,5393,5277,treatMapPinAdded,2568,193,11
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,US,Retail,never,170898,168864,58762,12827,6349,6478,treatMapPinAdded,2767,312,16
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,US,Pet Services,active,50117,49433,18987,4451,2238,2213,treatMapPinAdded,1080,96,6
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,US,Pet Services,lapsed,62961,62296,20878,5226,2663,2563,treatMapPinAdded,1134,123,7
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,US,Pet Services,never,96090,94350,29688,5390,2715,2675,treatMapPinAdded,1157,189,10
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,US,Health & Fitness,active,75629,74471,23461,5253,2684,2569,treatMapPinAdded,1149,152,8
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,US,Health & Fitness,lapsed,94165,92585,28216,5560,2929,2631,treatMapPinAdded,1359,167,12
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,US,Health & Fitness,never,141343,139740,39879,6314,3165,3149,treatMapPinAdded,1498,243,17
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,US,Home Services,active,176926,174577,48241,8372,4459,3913,treatMapPinAdded,1847,354,21
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,US,Home Services,lapsed,211254,207174,51417,8662,4351,4311,treatMapPinAdded,1873,367,22
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,US,Home Services,never,315271,309192,70878,10345,5470,4875,treatMapPinAdded,2398,568,32
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,CA,Food & Bakery,active,10023,9913,4584,1132,575,557,treatMapPinAdded,272,18,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,CA,Food & Bakery,lapsed,11912,11680,4597,1160,606,554,treatMapPinAdded,264,20,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,CA,Food & Bakery,never,18928,18699,6487,1618,789,829,treatMapPinAdded,377,34,2
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,CA,Retail,active,8340,8214,3133,854,445,409,treatMapPinAdded,199,15,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,CA,Retail,lapsed,10403,10217,3933,942,463,479,treatMapPinAdded,231,19,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,CA,Retail,never,14670,14393,4674,941,462,479,treatMapPinAdded,218,26,2
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,CA,Pet Services,active,4642,4561,1593,360,180,180,treatMapPinAdded,82,9,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,CA,Pet Services,lapsed,5463,5358,1890,384,194,190,treatMapPinAdded,88,11,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,CA,Pet Services,never,8121,7983,2460,461,244,217,treatMapPinAdded,111,14,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,CA,Health & Fitness,active,6845,6746,2242,425,212,213,treatMapPinAdded,92,13,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,CA,Health & Fitness,lapsed,8128,8001,2483,440,235,205,treatMapPinAdded,104,17,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,CA,Health & Fitness,never,12392,12174,3253,502,262,240,treatMapPinAdded,115,25,2
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,CA,Home Services,active,15792,15496,4304,682,347,335,treatMapPinAdded,154,31,2
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,CA,Home Services,lapsed,20011,19802,4739,742,363,379,treatMapPinAdded,171,38,2
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,CA,Home Services,never,30228,29833,6613,865,429,436,treatMapPinAdded,205,61,3
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,GB,Food & Bakery,active,11345,11146,4068,1071,529,542,treatMapPinAdded,239,31,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,GB,Food & Bakery,lapsed,13749,13608,4700,1033,552,481,treatMapPinAdded,247,41,2
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,GB,Food & Bakery,never,21296,21044,6473,1288,641,647,treatMapPinAdded,302,69,4
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,GB,Retail,active,9785,9667,3310,783,400,383,treatMapPinAdded,191,27,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,GB,Retail,lapsed,11422,11224,3877,719,353,366,treatMapPinAdded,171,34,2
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,GB,Retail,never,17553,17305,4807,896,466,430,treatMapPinAdded,198,57,3
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,GB,Pet Services,active,5140,5063,1573,310,154,156,treatMapPinAdded,68,17,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,GB,Pet Services,lapsed,6521,6450,1862,355,181,174,treatMapPinAdded,87,20,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,GB,Pet Services,never,9598,9442,2501,416,215,201,treatMapPinAdded,102,28,2
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,GB,Health & Fitness,active,8172,8013,2327,370,183,187,treatMapPinAdded,84,23,2
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,GB,Health & Fitness,lapsed,9860,9688,2543,388,192,196,treatMapPinAdded,90,27,2
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,GB,Health & Fitness,never,14707,14496,3285,453,225,228,treatMapPinAdded,108,45,3
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,GB,Home Services,active,18118,17851,4041,623,318,305,treatMapPinAdded,151,50,3
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,GB,Home Services,lapsed,22535,22274,4825,626,315,311,treatMapPinAdded,154,66,4
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,GB,Home Services,never,32799,32219,6203,759,372,387,treatMapPinAdded,186,89,5
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,AU,Food & Bakery,active,5970,5892,1915,396,209,187,treatMapPinAdded,88,18,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,AU,Food & Bakery,lapsed,7026,6925,2163,378,191,187,treatMapPinAdded,84,20,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,AU,Food & Bakery,never,10332,10214,2579,414,207,207,treatMapPinAdded,100,28,2
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,AU,Retail,active,4909,4834,1447,247,130,117,treatMapPinAdded,61,15,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,AU,Retail,lapsed,5729,5651,1607,260,138,122,treatMapPinAdded,55,16,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,AU,Retail,never,8415,8265,1942,282,147,135,treatMapPinAdded,66,23,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,AU,Pet Services,active,2728,2684,744,110,55,55,treatMapPinAdded,24,8,0
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,AU,Pet Services,lapsed,3254,3218,798,118,61,57,treatMapPinAdded,26,10,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,AU,Pet Services,never,4873,4780,1086,140,69,71,treatMapPinAdded,31,15,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,AU,Health & Fitness,active,3940,3866,886,133,68,65,treatMapPinAdded,33,12,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,AU,Health & Fitness,lapsed,4716,4623,961,128,64,64,treatMapPinAdded,28,13,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,AU,Health & Fitness,never,7226,7108,1353,165,81,84,treatMapPinAdded,40,20,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,AU,Home Services,active,9145,8979,1608,192,99,93,treatMapPinAdded,47,26,2
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,AU,Home Services,lapsed,11147,11009,2053,231,120,111,treatMapPinAdded,50,35,2
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,AU,Home Services,never,17021,16830,2577,273,143,130,treatMapPinAdded,64,55,3
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,NL,Food & Bakery,active,4333,4270,1220,195,95,100,treatMapPinAdded,48,13,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,NL,Food & Bakery,lapsed,5402,5315,1361,221,113,108,treatMapPinAdded,53,15,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,NL,Food & Bakery,never,7953,7841,1798,276,134,142,treatMapPinAdded,63,24,2
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,NL,Retail,active,3707,3647,954,157,78,79,treatMapPinAdded,34,12,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,NL,Retail,lapsed,4312,4229,1005,155,78,77,treatMapPinAdded,38,12,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,NL,Retail,never,6209,6122,1365,175,89,86,treatMapPinAdded,42,17,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,NL,Pet Services,active,1937,1915,453,60,32,28,treatMapPinAdded,14,6,0
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,NL,Pet Services,lapsed,2453,2413,541,73,39,34,treatMapPinAdded,17,7,0
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,NL,Pet Services,never,3450,3395,673,80,41,39,treatMapPinAdded,17,10,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,NL,Health & Fitness,active,2976,2920,574,73,37,36,treatMapPinAdded,17,8,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,NL,Health & Fitness,lapsed,3454,3414,673,73,37,36,treatMapPinAdded,17,10,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,NL,Health & Fitness,never,5275,5172,840,86,45,41,treatMapPinAdded,19,16,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,NL,Home Services,active,6825,6753,1156,116,62,54,treatMapPinAdded,27,21,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,NL,Home Services,lapsed,8485,8365,1349,125,62,63,treatMapPinAdded,27,25,1
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738922,adding business,B1 Add Your Business,business,2026-10-29,2,NL,Home Services,never,12675,12488,1737,149,79,70,treatMapPinAdded,32,38,2
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738927,adding home,N1 Add Your Home,neighbor,2026-10-29,2,US,Household with kids,n/a,11103053,10886548,3965651,786544,525638,260906,treatMapPinAdded,120758,14977,936
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738927,adding home,N1 Add Your Home,neighbor,2026-10-29,2,US,Household no kids,n/a,15009293,14855481,3480426,560157,387142,173015,treatMapPinAdded,89953,20576,1078
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738927,adding home,N1 Add Your Home,neighbor,2026-10-29,2,US,Dormant (90d+ inactive),n/a,6645992,6519063,1218355,135778,90186,45592,treatMapPinAdded,20978,21262,1200
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738927,adding home,N1 Add Your Home,neighbor,2026-10-29,2,CA,Household with kids,n/a,1055623,1044113,335722,77444,52413,25031,treatMapPinAdded,12223,1607,87
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738927,adding home,N1 Add Your Home,neighbor,2026-10-29,2,CA,Household no kids,n/a,1436447,1412933,319608,44947,29999,14948,treatMapPinAdded,7274,2165,124
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738927,adding home,N1 Add Your Home,neighbor,2026-10-29,2,CA,Dormant (90d+ inactive),n/a,614297,606077,102275,11329,7865,3464,treatMapPinAdded,1780,1943,96
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738927,adding home,N1 Add Your Home,neighbor,2026-10-29,2,GB,Household with kids,n/a,1187855,1164718,352000,65081,43816,21265,treatMapPinAdded,10388,2542,145
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738927,adding home,N1 Add Your Home,neighbor,2026-10-29,2,GB,Household no kids,n/a,1614630,1596322,325675,41402,27207,14195,treatMapPinAdded,6641,3945,217
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738927,adding home,N1 Add Your Home,neighbor,2026-10-29,2,GB,Dormant (90d+ inactive),n/a,687230,676212,100369,10174,6602,3572,treatMapPinAdded,1452,3423,174
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738927,adding home,N1 Add Your Home,neighbor,2026-10-29,2,AU,Household with kids,n/a,604320,592580,136874,22514,15483,7031,treatMapPinAdded,3205,1306,74
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738927,adding home,N1 Add Your Home,neighbor,2026-10-29,2,AU,Household no kids,n/a,771160,758207,128919,13134,8819,4315,treatMapPinAdded,2104,1808,120
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738927,adding home,N1 Add Your Home,neighbor,2026-10-29,2,AU,Dormant (90d+ inactive),n/a,360735,354059,42536,3392,2210,1182,treatMapPinAdded,480,1750,116
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738927,adding home,N1 Add Your Home,neighbor,2026-10-29,2,NL,Household with kids,n/a,434589,429919,95067,11271,7487,3784,treatMapPinAdded,1614,1095,57
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738927,adding home,N1 Add Your Home,neighbor,2026-10-29,2,NL,Household no kids,n/a,609604,597985,93008,8493,5931,2562,treatMapPinAdded,1360,1528,85
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738927,adding home,N1 Add Your Home,neighbor,2026-10-29,2,NL,Dormant (90d+ inactive),n/a,252510,247807,28387,1774,1187,587,treatMapPinAdded,248,1245,68
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738928,treatmap live,N2 Map Is Live,neighbor,2026-10-30,1,US,Household with kids,n/a,11963709,11769423,5572429,1426878,944984,481894,treatMapViewed,971165,16563,1031
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738928,treatmap live,N2 Map Is Live,neighbor,2026-10-30,1,US,Household no kids,n/a,15129352,14850016,4374880,902182,585365,316817,treatMapViewed,551914,17654,964
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738928,treatmap live,N2 Map Is Live,neighbor,2026-10-30,1,US,Dormant (90d+ inactive),n/a,6530725,6440030,1470061,223688,149880,73808,treatMapViewed,144452,16246,806
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738928,treatmap live,N2 Map Is Live,neighbor,2026-10-30,1,CA,Household with kids,n/a,995647,976898,406617,117531,81547,35984,treatMapViewed,79772,1216,60
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738928,treatmap live,N2 Map Is Live,neighbor,2026-10-30,1,CA,Household no kids,n/a,1372470,1346406,408286,76662,51788,24874,treatMapViewed,47603,1693,104
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738928,treatmap live,N2 Map Is Live,neighbor,2026-10-30,1,CA,Dormant (90d+ inactive),n/a,609559,601087,138881,18012,12426,5586,treatMapViewed,11694,1668,97
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738928,treatmap live,N2 Map Is Live,neighbor,2026-10-30,1,GB,Household with kids,n/a,1218803,1198765,432521,101754,67683,34071,treatMapViewed,63158,2476,149
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738928,treatmap live,N2 Map Is Live,neighbor,2026-10-30,1,GB,Household no kids,n/a,1549814,1523015,404930,59690,39269,20421,treatMapViewed,35437,3294,199
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738928,treatmap live,N2 Map Is Live,neighbor,2026-10-30,1,GB,Dormant (90d+ inactive),n/a,717592,708447,135000,17232,11409,5823,treatMapViewed,10561,3389,182
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738928,treatmap live,N2 Map Is Live,neighbor,2026-10-30,1,AU,Household with kids,n/a,611897,601396,179840,37257,25754,11503,treatMapViewed,25325,1184,85
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738928,treatmap live,N2 Map Is Live,neighbor,2026-10-30,1,AU,Household no kids,n/a,818660,809834,173315,22075,14642,7433,treatMapViewed,13284,1677,96
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738928,treatmap live,N2 Map Is Live,neighbor,2026-10-30,1,AU,Dormant (90d+ inactive),n/a,349766,342812,52489,5507,3809,1698,treatMapViewed,3531,1404,82
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738928,treatmap live,N2 Map Is Live,neighbor,2026-10-30,1,NL,Household with kids,n/a,440550,434333,121787,19015,12244,6771,treatMapViewed,11582,862,42
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738928,treatmap live,N2 Map Is Live,neighbor,2026-10-30,1,NL,Household no kids,n/a,615845,606627,116655,12662,8126,4536,treatMapViewed,8615,1277,81
+1095683,[DEMO] TM26 - Neighborhood Treat Map,20738928,treatmap live,N2 Map Is Live,neighbor,2026-10-30,1,NL,Dormant (90d+ inactive),n/a,266478,263388,36535,3461,2407,1054,treatMapViewed,2265,1246,68
