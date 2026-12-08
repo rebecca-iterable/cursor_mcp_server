@@ -6,7 +6,16 @@
     "NBX_L19": 12155804,
     "NBX_L23": 12155805
   },
-  "templates": {},
+  "templates": {
+    "NBX_T_SNF_PUSH": 28782609,
+    "NBX_T_VOICE_PUSH": 28782610,
+    "NBX_T_SNL_PUSH": 28782611,
+    "NBX_T_WC_PUSH": 28782612,
+    "NBX_T_T24_PUSH": 28782613,
+    "NBX_T_FOLLOWUP_PUSH": 28782614,
+    "NBX_T_APPOPEN_INAPP": 28782620,
+    "NBX_T_CONTENT_EMAIL": 28782622
+  },
   "blasts": {},
   "journeys": {}
 }
