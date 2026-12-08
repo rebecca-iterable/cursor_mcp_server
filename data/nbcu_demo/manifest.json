@@ -1,0 +1,609 @@
+{
+  "project": 19767,
+  "lists": [
+    {
+      "name": "NBX_L07"
+    },
+    {
+      "name": "NBX_L12"
+    },
+    {
+      "name": "NBX_L19"
+    },
+    {
+      "name": "NBX_L23"
+    }
+  ],
+  "fields": [
+    {
+      "name": "NBX_SEG",
+      "values": "C01-C09"
+    },
+    {
+      "name": "NBX_TIER",
+      "values": "A1-A4"
+    },
+    {
+      "name": "NBX_REC_SLOT",
+      "values": "B1-B9"
+    }
+  ],
+  "users": [
+    {
+      "email": "rebecca@iterable.com",
+      "dataFields": {
+        "NBX_SEG": "C07",
+        "NBX_TIER": "A1",
+        "NBX_REC_SLOT": "B7"
+      },
+      "lists": [
+        "NBX_L07",
+        "NBX_L12"
+      ]
+    },
+    {
+      "email": "nbx.demo+001@example.com",
+      "dataFields": {
+        "NBX_SEG": "C01",
+        "NBX_TIER": "A1",
+        "NBX_REC_SLOT": "B2"
+      },
+      "lists": [
+        "NBX_L12"
+      ]
+    },
+    {
+      "email": "nbx.demo+002@example.com",
+      "dataFields": {
+        "NBX_SEG": "C02",
+        "NBX_TIER": "A2",
+        "NBX_REC_SLOT": "B3"
+      },
+      "lists": [
+        "NBX_L12",
+        "NBX_L07"
+      ]
+    },
+    {
+      "email": "nbx.demo+003@example.com",
+      "dataFields": {
+        "NBX_SEG": "C03",
+        "NBX_TIER": "A3",
+        "NBX_REC_SLOT": "B4"
+      },
+      "lists": [
+        "NBX_L12"
+      ]
+    },
+    {
+      "email": "nbx.demo+004@example.com",
+      "dataFields": {
+        "NBX_SEG": "C04",
+        "NBX_TIER": "A4",
+        "NBX_REC_SLOT": "B5"
+      },
+      "lists": [
+        "NBX_L12",
+        "NBX_L07"
+      ]
+    },
+    {
+      "email": "nbx.demo+005@example.com",
+      "dataFields": {
+        "NBX_SEG": "C05",
+        "NBX_TIER": "A1",
+        "NBX_REC_SLOT": "B6"
+      },
+      "lists": [
+        "NBX_L12"
+      ]
+    },
+    {
+      "email": "nbx.demo+006@example.com",
+      "dataFields": {
+        "NBX_SEG": "C06",
+        "NBX_TIER": "A2",
+        "NBX_REC_SLOT": "B7"
+      },
+      "lists": [
+        "NBX_L12",
+        "NBX_L07"
+      ]
+    },
+    {
+      "email": "nbx.demo+007@example.com",
+      "dataFields": {
+        "NBX_SEG": "C07",
+        "NBX_TIER": "A3",
+        "NBX_REC_SLOT": "B8"
+      },
+      "lists": [
+        "NBX_L12"
+      ]
+    },
+    {
+      "email": "nbx.demo+008@example.com",
+      "dataFields": {
+        "NBX_SEG": "C08",
+        "NBX_TIER": "A4",
+        "NBX_REC_SLOT": "B9"
+      },
+      "lists": [
+        "NBX_L12",
+        "NBX_L07"
+      ]
+    },
+    {
+      "email": "nbx.demo+009@example.com",
+      "dataFields": {
+        "NBX_SEG": "C09",
+        "NBX_TIER": "A1",
+        "NBX_REC_SLOT": "B1"
+      },
+      "lists": [
+        "NBX_L12"
+      ]
+    },
+    {
+      "email": "nbx.demo+010@example.com",
+      "dataFields": {
+        "NBX_SEG": "C01",
+        "NBX_TIER": "A2",
+        "NBX_REC_SLOT": "B2"
+      },
+      "lists": [
+        "NBX_L12",
+        "NBX_L07"
+      ]
+    },
+    {
+      "email": "nbx.demo+011@example.com",
+      "dataFields": {
+        "NBX_SEG": "C02",
+        "NBX_TIER": "A3",
+        "NBX_REC_SLOT": "B3"
+      },
+      "lists": [
+        "NBX_L12"
+      ]
+    },
+    {
+      "email": "nbx.demo+012@example.com",
+      "dataFields": {
+        "NBX_SEG": "C03",
+        "NBX_TIER": "A4",
+        "NBX_REC_SLOT": "B4"
+      },
+      "lists": [
+        "NBX_L12",
+        "NBX_L07"
+      ]
+    },
+    {
+      "email": "nbx.demo+013@example.com",
+      "dataFields": {
+        "NBX_SEG": "C04",
+        "NBX_TIER": "A1",
+        "NBX_REC_SLOT": "B5"
+      },
+      "lists": [
+        "NBX_L12"
+      ]
+    },
+    {
+      "email": "nbx.demo+014@example.com",
+      "dataFields": {
+        "NBX_SEG": "C05",
+        "NBX_TIER": "A2",
+        "NBX_REC_SLOT": "B6"
+      },
+      "lists": [
+        "NBX_L12",
+        "NBX_L07"
+      ]
+    },
+    {
+      "email": "nbx.demo+015@example.com",
+      "dataFields": {
+        "NBX_SEG": "C06",
+        "NBX_TIER": "A3",
+        "NBX_REC_SLOT": "B7"
+      },
+      "lists": [
+        "NBX_L12"
+      ]
+    },
+    {
+      "email": "nbx.demo+016@example.com",
+      "dataFields": {
+        "NBX_SEG": "C07",
+        "NBX_TIER": "A4",
+        "NBX_REC_SLOT": "B8"
+      },
+      "lists": [
+        "NBX_L12",
+        "NBX_L07"
+      ]
+    },
+    {
+      "email": "nbx.demo+017@example.com",
+      "dataFields": {
+        "NBX_SEG": "C08",
+        "NBX_TIER": "A1",
+        "NBX_REC_SLOT": "B9"
+      },
+      "lists": [
+        "NBX_L12"
+      ]
+    },
+    {
+      "email": "nbx.demo+018@example.com",
+      "dataFields": {
+        "NBX_SEG": "C09",
+        "NBX_TIER": "A2",
+        "NBX_REC_SLOT": "B1"
+      },
+      "lists": [
+        "NBX_L12",
+        "NBX_L07"
+      ]
+    },
+    {
+      "email": "nbx.demo+019@example.com",
+      "dataFields": {
+        "NBX_SEG": "C01",
+        "NBX_TIER": "A3",
+        "NBX_REC_SLOT": "B2"
+      },
+      "lists": [
+        "NBX_L12"
+      ]
+    },
+    {
+      "email": "nbx.demo+020@example.com",
+      "dataFields": {
+        "NBX_SEG": "C02",
+        "NBX_TIER": "A4",
+        "NBX_REC_SLOT": "B3"
+      },
+      "lists": [
+        "NBX_L12",
+        "NBX_L07"
+      ]
+    },
+    {
+      "email": "nbx.demo+021@example.com",
+      "dataFields": {
+        "NBX_SEG": "C03",
+        "NBX_TIER": "A1",
+        "NBX_REC_SLOT": "B4"
+      },
+      "lists": [
+        "NBX_L19"
+      ]
+    },
+    {
+      "email": "nbx.demo+022@example.com",
+      "dataFields": {
+        "NBX_SEG": "C04",
+        "NBX_TIER": "A2",
+        "NBX_REC_SLOT": "B5"
+      },
+      "lists": [
+        "NBX_L19"
+      ]
+    },
+    {
+      "email": "nbx.demo+023@example.com",
+      "dataFields": {
+        "NBX_SEG": "C05",
+        "NBX_TIER": "A3",
+        "NBX_REC_SLOT": "B6"
+      },
+      "lists": [
+        "NBX_L19"
+      ]
+    },
+    {
+      "email": "nbx.demo+024@example.com",
+      "dataFields": {
+        "NBX_SEG": "C06",
+        "NBX_TIER": "A4",
+        "NBX_REC_SLOT": "B7"
+      },
+      "lists": [
+        "NBX_L19"
+      ]
+    },
+    {
+      "email": "nbx.demo+025@example.com",
+      "dataFields": {
+        "NBX_SEG": "C07",
+        "NBX_TIER": "A1",
+        "NBX_REC_SLOT": "B8"
+      },
+      "lists": [
+        "NBX_L19"
+      ]
+    },
+    {
+      "email": "nbx.demo+026@example.com",
+      "dataFields": {
+        "NBX_SEG": "C08",
+        "NBX_TIER": "A2",
+        "NBX_REC_SLOT": "B9"
+      },
+      "lists": [
+        "NBX_L19"
+      ]
+    },
+    {
+      "email": "nbx.demo+027@example.com",
+      "dataFields": {
+        "NBX_SEG": "C09",
+        "NBX_TIER": "A3",
+        "NBX_REC_SLOT": "B1"
+      },
+      "lists": [
+        "NBX_L19"
+      ]
+    },
+    {
+      "email": "nbx.demo+028@example.com",
+      "dataFields": {
+        "NBX_SEG": "C01",
+        "NBX_TIER": "A4",
+        "NBX_REC_SLOT": "B2"
+      },
+      "lists": [
+        "NBX_L19"
+      ]
+    },
+    {
+      "email": "nbx.demo+029@example.com",
+      "dataFields": {
+        "NBX_SEG": "C02",
+        "NBX_TIER": "A1",
+        "NBX_REC_SLOT": "B3"
+      },
+      "lists": [
+        "NBX_L19"
+      ]
+    },
+    {
+      "email": "nbx.demo+030@example.com",
+      "dataFields": {
+        "NBX_SEG": "C03",
+        "NBX_TIER": "A2",
+        "NBX_REC_SLOT": "B4"
+      },
+      "lists": [
+        "NBX_L19"
+      ]
+    },
+    {
+      "email": "nbx.demo+031@example.com",
+      "dataFields": {
+        "NBX_SEG": "C04",
+        "NBX_TIER": "A3",
+        "NBX_REC_SLOT": "B5"
+      },
+      "lists": [
+        "NBX_L19"
+      ]
+    },
+    {
+      "email": "nbx.demo+032@example.com",
+      "dataFields": {
+        "NBX_SEG": "C05",
+        "NBX_TIER": "A4",
+        "NBX_REC_SLOT": "B6"
+      },
+      "lists": [
+        "NBX_L19"
+      ]
+    },
+    {
+      "email": "nbx.demo+033@example.com",
+      "dataFields": {
+        "NBX_SEG": "C06",
+        "NBX_TIER": "A1",
+        "NBX_REC_SLOT": "B7"
+      },
+      "lists": [
+        "NBX_L23"
+      ]
+    },
+    {
+      "email": "nbx.demo+034@example.com",
+      "dataFields": {
+        "NBX_SEG": "C07",
+        "NBX_TIER": "A2",
+        "NBX_REC_SLOT": "B8"
+      },
+      "lists": [
+        "NBX_L23"
+      ]
+    },
+    {
+      "email": "nbx.demo+035@example.com",
+      "dataFields": {
+        "NBX_SEG": "C08",
+        "NBX_TIER": "A3",
+        "NBX_REC_SLOT": "B9"
+      },
+      "lists": [
+        "NBX_L23"
+      ]
+    },
+    {
+      "email": "nbx.demo+036@example.com",
+      "dataFields": {
+        "NBX_SEG": "C09",
+        "NBX_TIER": "A4",
+        "NBX_REC_SLOT": "B1"
+      },
+      "lists": [
+        "NBX_L23"
+      ]
+    },
+    {
+      "email": "nbx.demo+037@example.com",
+      "dataFields": {
+        "NBX_SEG": "C01",
+        "NBX_TIER": "A1",
+        "NBX_REC_SLOT": "B2"
+      },
+      "lists": [
+        "NBX_L23"
+      ]
+    },
+    {
+      "email": "nbx.demo+038@example.com",
+      "dataFields": {
+        "NBX_SEG": "C02",
+        "NBX_TIER": "A2",
+        "NBX_REC_SLOT": "B3"
+      },
+      "lists": [
+        "NBX_L23"
+      ]
+    },
+    {
+      "email": "nbx.demo+039@example.com",
+      "dataFields": {
+        "NBX_SEG": "C03",
+        "NBX_TIER": "A3",
+        "NBX_REC_SLOT": "B4"
+      },
+      "lists": [
+        "NBX_L23"
+      ]
+    },
+    {
+      "email": "nbx.demo+040@example.com",
+      "dataFields": {
+        "NBX_SEG": "C04",
+        "NBX_TIER": "A4",
+        "NBX_REC_SLOT": "B5"
+      },
+      "lists": [
+        "NBX_L23"
+      ]
+    }
+  ],
+  "templates": [
+    {
+      "name": "NBX_T_SNF_PUSH",
+      "channel": "push",
+      "title": "Sunday Night Football",
+      "message": "Kickoff is at 8:20 ET. Tap to watch live."
+    },
+    {
+      "name": "NBX_T_VOICE_PUSH",
+      "channel": "push",
+      "title": "The Voice",
+      "message": "Live playoffs tonight. Tap to tune in."
+    },
+    {
+      "name": "NBX_T_SNL_PUSH",
+      "channel": "push",
+      "title": "Saturday Night Live",
+      "message": "A new SNL is on this Saturday."
+    },
+    {
+      "name": "NBX_T_WC_PUSH",
+      "channel": "push",
+      "title": "World Cup",
+      "message": "The World Cup draw recap is up."
+    },
+    {
+      "name": "NBX_T_T24_PUSH",
+      "channel": "push",
+      "title": "Premieres tomorrow",
+      "message": "Your fall premiere lands tomorrow. Set a reminder."
+    },
+    {
+      "name": "NBX_T_FOLLOWUP_PUSH",
+      "channel": "push",
+      "title": "Premiering now",
+      "message": "It is on now. Tap to start watching."
+    },
+    {
+      "name": "NBX_T_APPOPEN_INAPP",
+      "channel": "inapp",
+      "title": "Fall premiere week",
+      "message": "New episodes all week. See the lineup."
+    },
+    {
+      "name": "NBX_T_CONTENT_EMAIL",
+      "channel": "email",
+      "title": "Your fall premiere lineup",
+      "message": "New episodes all week. See the lineup."
+    }
+  ],
+  "blasts": [
+    {
+      "name": "NBX_P_SNF_1207",
+      "template": "NBX_T_SNF_PUSH",
+      "list": "NBX_L07",
+      "tap": true
+    },
+    {
+      "name": "NBX_P_VOICE_1207",
+      "template": "NBX_T_VOICE_PUSH",
+      "list": "NBX_L07",
+      "tap": false
+    },
+    {
+      "name": "NBX_P_SNL_1207",
+      "template": "NBX_T_SNL_PUSH",
+      "list": "NBX_L07",
+      "tap": true
+    },
+    {
+      "name": "NBX_P_WC_1208",
+      "template": "NBX_T_WC_PUSH",
+      "list": "NBX_L07",
+      "tap": false
+    }
+  ],
+  "journeys": [
+    {
+      "name": "NBX_J01_SNF_KICKOFF",
+      "entry": "list subscribe NBX_L12",
+      "steps": "push NBX_T_SNF_PUSH, wait 1 day, push NBX_T_FOLLOWUP_PUSH",
+      "state": "active"
+    },
+    {
+      "name": "NBX_J02_PREMIERE_WEEK",
+      "entry": "API trigger, filter NBX_SEG in C03,C07",
+      "steps": "push NBX_T_T24_PUSH, in-app NBX_T_APPOPEN_INAPP",
+      "state": "active"
+    },
+    {
+      "name": "NBX_J03_LAPSED_REACTIVATION",
+      "entry": "API trigger, suppression list NBX_L12",
+      "steps": "push NBX_T_VOICE_PUSH, wait 3 days, push NBX_T_FOLLOWUP_PUSH",
+      "state": "inactive"
+    },
+    {
+      "name": "NBX_J04_WORLD_CUP_ALERTS",
+      "entry": "API trigger, split on NBX_TIER (A1,A2 vs A3,A4)",
+      "steps": "push NBX_T_WC_PUSH on each branch",
+      "state": "inactive"
+    },
+    {
+      "name": "NBX_J05_ONBOARDING_SERIES",
+      "entry": "API trigger, no list or field",
+      "steps": "push NBX_T_SNF_PUSH, wait 1 day, push NBX_T_SNL_PUSH, wait 1 day, push NBX_T_VOICE_PUSH",
+      "state": "active"
+    },
+    {
+      "name": "NBX_J06_OLYMPICS_RECAP",
+      "entry": "list subscribe NBX_L19, filter NBX_SEG in C01,C02,C03",
+      "steps": "push NBX_T_WC_PUSH, in-app NBX_T_APPOPEN_INAPP",
+      "state": "active"
+    }
+  ]
+}
