@@ -22,5 +22,11 @@
     "NBX_P_SNL_1207": 21426464,
     "NBX_P_WC_1208": 21426465
   },
+  "blastCampaignTemplates": {
+    "NBX_P_SNF_1207": 28782640,
+    "NBX_P_VOICE_1207": 28782639,
+    "NBX_P_SNL_1207": 28782641,
+    "NBX_P_WC_1208": 28782642
+  },
   "journeys": {}
 }
