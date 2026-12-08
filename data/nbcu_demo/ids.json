@@ -16,6 +16,11 @@
     "NBX_T_APPOPEN_INAPP": 28782620,
     "NBX_T_CONTENT_EMAIL": 28782622
   },
-  "blasts": {},
+  "blasts": {
+    "NBX_P_SNF_1207": 21426463,
+    "NBX_P_VOICE_1207": 21426462,
+    "NBX_P_SNL_1207": 21426464,
+    "NBX_P_WC_1208": 21426465
+  },
   "journeys": {}
 }
