@@ -4,8 +4,11 @@ Project **rebecca test project (19767)**, Pacific time. Everything created for t
 
 ## Before the demo
 
-- [ ] Cursor: open this repo. In MCP settings, sign in to **Iterable Production** (project 19767). Its sign-in expired on Dec 8; `iterable-mcp-v2` points at the same project and works as a backup.
-- [ ] Start a fresh agent chat for part 1 and another for part 2.
+- [ ] Cursor: open this repo. In MCP settings, sign in to both project 19767 connections from `.cursor/mcp.json`:
+  - **Iterable Production (read-only)** uses `access=read`. It's for part 1, and it can't change or send anything.
+  - **Iterable Production** uses the default full access. It's for part 2: it builds the journey and sends the proof.
+  - Turn off `iterable-mcp-v2`. It's Iterable's internal endpoint (`boss.prd-itbl.co`, VPN only), not what customers use.
+- [ ] Start a fresh agent chat for part 1 and another for part 2. In the part 1 chat, turn off **Iterable Production** so only the read-only connection is available. In the part 2 chat, turn it back on.
 - [ ] Phone: notifications on for the Iterable test app (`com.iterable.rebeccatestapp`).
 - [ ] Iterable UI open in a tab on the journeys list, filtered to `NBX_`.
 - [ ] Archive every `NBX_J07_FALL_PREMIERE_LAUNCH` draft in the UI first (Nova can't delete journeys). If one exists, Nova edits it in place instead of building a new one, and it skips the "Proceed? (yes/no)" step. Dry-run drafts to archive: Production 3036428; Sandbox 3036401, 3036422, 3036430.
@@ -27,7 +30,7 @@ Project **rebecca test project (19767)**, Pacific time. Everything created for t
 
 ## Part 1: Read-only ops copilot (8 min)
 
-Open with: "Everything in this part is read-only, it only uses your coded names, and it never touches viewing data."
+Open with: "Everything in this part is read-only, it only uses your coded names, and it never touches viewing data. Read-only isn't just a promise in the prompt. This connection is set to `access=read`, so Iterable won't let it change anything. You choose the access level for each connection, on top of your existing Iterable roles."
 
 ### Prompt 1: push performance
 
@@ -99,9 +102,10 @@ Show me a preview of the email template NBX_T_CONTENT_EMAIL (template 28782622),
 Dry run Dec 8:
 
 - **Preview** works on the Iterable Production connection. It shows subject "Your fall premiere lineup", from "NBX Demo", and preheader "New episodes all week."
-- **The proof doesn't work on the Iterable Production connection.** That connection has no proof tool, and Nova says it can't send proofs. The `iterable-mcp-v2` connection, on the same project 19767, has the proof tools. Its `send_proof` sent the proof to the signed-in user's own address.
-- **Turn on `iterable-mcp-v2` for the part 2 chat**, or the agent won't find a way to send the proof.
+- **The proof failed** when the Production connection used `access=write`, because that setting blocks sending. It sent fine through a connection with full access.
+- **The fix is in place:** the Iterable Production connection now uses the default full access. Re-test the proof on it before the demo.
 - **Ask for "my own Iterable address", not a named email.** `send_proof` only sends to yourself or to an internal list. A named address opens the send-proof dialog instead.
+- **If asked "can it send?":** it can send proofs and schedule one-time blasts, and Nova asks before any send. It can't send a campaign immediately, activate a triggered campaign, or publish a journey.
 
 Say plainly: "Preview and proof are email at GA. Push preview isn't available yet, so I'm showing email as a preview of where content creation is going."
 
