@@ -63,15 +63,17 @@ Seed project 19767 with NBCU-style data so the two demo segments run live and re
 |---|---|---|---|
 | `NBX_J01_SNF_KICKOFF` | Enters on `NBX_L12` subscribe | push → wait → push | Active |
 | `NBX_J02_PREMIERE_WEEK` | Filter `NBX_SEG` in `C03`, `C07` | push → in-app | Active |
-| `NBX_J03_LAPSED_REACTIVATION` | Suppression list `NBX_L12` | push → wait 3d → push | Inactive |
-| `NBX_J04_WORLD_CUP_ALERTS` | Branch on `NBX_TIER` (`A1`/`A2` vs `A3`/`A4`) | push per branch | Inactive |
+| `NBX_J03_LAPSED_REACTIVATION` | Suppression list `NBX_L12` | push → wait 3d → push | Draft (never published) |
+| `NBX_J04_WORLD_CUP_ALERTS` | Branch on `NBX_TIER` (`A1`/`A2` vs `A3`/`A4`) | push per branch | Draft (never published) |
 | `NBX_J05_ONBOARDING_SERIES` | API trigger, no list or field | push × 3 | Active |
 | `NBX_J06_OLYMPICS_RECAP` | Enters on `NBX_L19`, filter `NBX_SEG` | push → in-app | Active |
 
 Expected audit answers:
-- "Which journeys use `NBX_L12`? Flag inactive." → J01 (active, entry) and J03 (inactive, suppression).
-- "Audit active journeys that reference `NBX_SEG`." → J02 and J06.
-- "Where is `NBX_L23` used?" → nowhere.
+- "Which journeys use `NBX_L12`? Flag any that aren't live." → J01 (live, entry) and J03 (draft, suppression).
+- "Audit live journeys that reference `NBX_SEG`." → J02 and J06.
+- "Where is `NBX_L23` used?" → no journeys or campaign send lists (optional prompt).
+
+Nova can't publish or toggle journeys, so Rebecca published J01, J02, J05 and J06 once in the UI (Dec 8). J03 and J04 stay drafts, which gives the "not live" contrast without turning anything off.
 
 ### Push blast campaigns (real sends, low volume)
 
@@ -84,7 +86,7 @@ Four blasts to `NBX_L07`, sent Dec 7–8 so they fall inside "the last 7 days" o
 | `NBX_P_SNL_1207` | New SNL this Saturday. |
 | `NBX_P_WC_1208` | World Cup draw recap is up. |
 
-- `rebecca@iterable.com` is the only recipient with a device, so each campaign shows 1 send and an open rate of 0% or 100%. Tap SNF and SNL, ignore Voice and World Cup, so the chart has a spread. Present it as the capability running on real data, not as benchmarks.
+- `rebecca@iterable.com` is the only recipient with a device. Iterable counts push sends per device (6 enabled devices), so each campaign shows ~6 sends and 1 unique open: 16.7% for SNF, Voice and SNL, 25% for World Cup (4 devices). Present it as the capability running on real data, not as benchmarks.
 - The demo prompt says "last 7 days" instead of "last week," because last week (Nov 30 – Dec 6) has no NBX sends.
 
 ## Segment 2 assets (pre-built for the live build)
