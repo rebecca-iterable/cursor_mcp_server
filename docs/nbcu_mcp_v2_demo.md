@@ -93,8 +93,15 @@ Iterable has no "send 24 hours before" step, so the prompt has the list loaded 2
 ### Prompt 6: preview what's coming for content
 
 ```text
-Show me a preview of the email template NBX_T_CONTENT_EMAIL, then send a proof to rebecca@iterable.com.
+Show me a preview of the email template NBX_T_CONTENT_EMAIL (template 28782622), then send a proof to my own Iterable address.
 ```
+
+Dry run Dec 8:
+
+- **Preview** works on the Iterable Production connection. It shows subject "Your fall premiere lineup", from "NBX Demo", and preheader "New episodes all week."
+- **The proof doesn't work on the Iterable Production connection.** That connection has no proof tool, and Nova says it can't send proofs. The `iterable-mcp-v2` connection, on the same project 19767, has the proof tools. Its `send_proof` sent the proof to the signed-in user's own address.
+- **Turn on `iterable-mcp-v2` for the part 2 chat**, or the agent won't find a way to send the proof.
+- **Ask for "my own Iterable address", not a named email.** `send_proof` only sends to yourself or to an internal list. A named address opens the send-proof dialog instead.
 
 Say plainly: "Preview and proof are email at GA. Push preview isn't available yet, so I'm showing email as a preview of where content creation is going."
 
