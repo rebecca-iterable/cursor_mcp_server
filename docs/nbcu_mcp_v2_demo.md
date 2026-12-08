@@ -103,7 +103,8 @@ Dry run Dec 8:
 
 - **Preview** works on the Iterable Production connection. It shows subject "Your fall premiere lineup", from "NBX Demo", and preheader "New episodes all week."
 - **The proof failed** when the Production connection used `access=write`, because that setting blocks sending. It sent fine through a connection with full access.
-- **The fix is in place:** the Iterable Production connection now uses the default full access. Re-test the proof on it before the demo.
+- **The fix is in place:** the Iterable Production connection now uses the default full access. On Dec 8 it sent the proof with `send_proof`.
+- **Nova doesn't send proofs.** Asked to send one, it says it has no tool for it. The proof comes from the connection's own `send_proof` tool, which the Cursor agent calls directly. If the agent asks Nova instead and gets "no tool", tell it: "use the send_proof tool".
 - **Ask for "my own Iterable address", not a named email.** `send_proof` only sends to yourself or to an internal list. A named address opens the send-proof dialog instead.
 - **If asked "can it send?":** it can send proofs and schedule one-time blasts, and Nova asks before any send. It can't send a campaign immediately, activate a triggered campaign, or publish a journey.
 
