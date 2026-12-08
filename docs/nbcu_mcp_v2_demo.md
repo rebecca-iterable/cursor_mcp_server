@@ -8,7 +8,7 @@ Project **rebecca test project (19767)**, Pacific time. Everything created for t
 - [ ] Start a fresh agent chat for part 1 and another for part 2.
 - [ ] Phone: notifications on for the Iterable test app (`com.iterable.rebeccatestapp`).
 - [ ] Iterable UI open in a tab on the journeys list, filtered to `NBX_`.
-- [ ] If you reran part 2 in a dry run, archive the old `NBX_J07_FALL_PREMIERE_LAUNCH` draft in the UI first (Nova can't delete journeys).
+- [ ] Archive every `NBX_J07_FALL_PREMIERE_LAUNCH` draft in the UI first (Nova can't delete journeys). If one exists, Nova edits it in place instead of building a new one, and it skips the "Proceed? (yes/no)" step. Dry-run drafts to archive: Production 3036428; Sandbox 3036401, 3036422, 3036430.
 
 ## What's in the project
 
@@ -74,11 +74,20 @@ Open with: "Now I'll build a journey from one sentence. It will be staged, not p
 ### Prompt 5: build
 
 ```text
-Build a journey named NBX_J07_FALL_PREMIERE_LAUNCH for the fall premiere launch. Entry: when a user subscribes to list NBX_L12. Send a push at T-24h using template NBX_T_T24_PUSH, then an in-app message using NBX_T_APPOPEN_INAPP that shows on app open, then wait 4 hours and send a follow-up push with NBX_T_FOLLOWUP_PUSH only to people who didn't open the first push. Name every step in UPPERCASE with the NBX_J07_ prefix. Save it as a draft and show me the journey canvas. Don't publish.
+Build a draft journey named NBX_J07_FALL_PREMIERE_LAUNCH for the fall premiere launch. First look up the IDs of static list NBX_L12, push templates NBX_T_T24_PUSH and NBX_T_FOLLOWUP_PUSH, and in-app template NBX_T_APPOPEN_INAPP in this project, and use those IDs. Steps, with these exact names: 1. NBX_J07_ENTRY: list-subscribe trigger on NBX_L12 (the list is loaded 24 hours before the premiere). 2. NBX_J07_T24_PUSH: send NBX_T_T24_PUSH right away. 3. NBX_J07_APPOPEN_INAPP: send NBX_T_APPOPEN_INAPP; it shows the next time the user opens the app. 4. NBX_J07_WAIT_4H: wait 4 hours. 5. NBX_J07_OPENED_CHECK: Yes/No filter on the system event pushOpen (event type pushOpen, not a custom event) whose campaignId equals the campaign ID of NBX_J07_T24_PUSH (its campaign ID, not its node ID). 6. NBX_J07_FOLLOWUP_PUSH: on the No branch only, send NBX_T_FOLLOWUP_PUSH. Save it as a draft, check that it passes validation, and show me the journey canvas. Don't publish.
 ```
 
-- Nova replies with a plan ending "Proceed? (yes/no)". **Read it out**: "It tells me exactly what it will create and waits for me." Answer `yes`.
-- The agent then shows the journey with `view_journey_canvas`. Point at the canvas audit: whether it's ready to publish, and any warnings.
+The same prompt works in Sandbox (33820) and Production (19767) because it looks up IDs by name. Each wording choice fixes something an earlier dry run got wrong:
+
+- Without the ID lookup, Nova used a custom event as the trigger and attached no templates.
+- Without "campaign ID, not node ID", the open check compared against the step's node ID.
+- Without "system event pushOpen, not a custom event", Production built the open check on a custom event. It passed validation, but everyone would have gotten the follow-up.
+
+Iterable has no "send 24 hours before" step, so the prompt has the list loaded 24 hours ahead instead.
+
+- Nova first lists the IDs it found and the plan, ending "Proceed? (yes/no)". **Read it out**: "It looks up your assets by name, tells me exactly what it will create, and waits for me." Answer `yes`.
+- The agent then shows the journey with `view_journey_canvas`. Point at the canvas audit: it passes validation, and it flags one warning (the in-app step right after the push with no delay). That's intended, since the in-app only shows on the next app open, and it's a good example of the canvas checking the build.
+- Before calling it done, check on the canvas that `NBX_J07_OPENED_CHECK` filters on `pushOpen` with the campaign ID of `NBX_J07_T24_PUSH`. Nova's text summary has been wrong about this before.
 - If the canvas doesn't render inline in Cursor, open the journey link the agent returns. It lands on the draft in Iterable.
 
 ### Prompt 6: preview what's coming for content
@@ -103,7 +112,8 @@ Say plainly: "Preview and proof are email at GA. Push preview isn't available ye
 ## Known behavior
 
 - Iterable copies templates into journey-owned versions when a journey step is created. Step titles follow the `NBX_J0#_` pattern, but the underlying campaigns keep Iterable's automatic names ("… campaign from Draft Workflow …"). They can only be renamed in the UI.
-- Iterable adds "suppression list test" (8111722) to new journey triggers. It was removed from J01–J06. Check whether it shows up on J07 and mention it if asked.
+- Iterable adds "suppression list test" (8111722) to new journey triggers. It was removed from J01–J06. It does show up on the J07 trigger in Production (not in Sandbox). Leave it and explain it if asked.
+- Recommended flow for a real build: run prompt 5 in Sandbox, check the canvas, then run the same prompt in Production. Copying a journey across projects is UI-only ("Make a copy"). Sandbox in-app needed its own message type (201309).
 - Templates must have `en-US` content or pushes to `en-US` profiles are skipped (`LocaleMismatch`). All `NBX_T_` templates have it.
 
 ## After the demo
