@@ -5,7 +5,12 @@
     "lists": { "NBX_L12": 12173538 },
     "templates": {
       "NBX_T_T24_PUSH": 28813370,
-      "NBX_T_FOLLOWUP_PUSH": 28813369
+      "NBX_T_FOLLOWUP_PUSH": 28813369,
+      "NBX_T_APPOPEN_INAPP": 28813518
+    },
+    "dryRunJourneyDrafts": {
+      "NBX_J07_FALL_PREMIERE_LAUNCH_run1_ids": 3036401,
+      "NBX_J07_FALL_PREMIERE_LAUNCH_run2_portable": 3036422
     }
   },
   "lists": {
