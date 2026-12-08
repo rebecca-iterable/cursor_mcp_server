@@ -1,5 +1,13 @@
 {
   "project": 19767,
+  "sandbox": {
+    "project": 33820,
+    "lists": { "NBX_L12": 12173538 },
+    "templates": {
+      "NBX_T_T24_PUSH": 28813370,
+      "NBX_T_FOLLOWUP_PUSH": 28813369
+    }
+  },
   "lists": {
     "NBX_L07": 12155803,
     "NBX_L12": 12155802,
