@@ -4,14 +4,22 @@ Project **rebecca test project (19767)**, Pacific time. Everything created for t
 
 ## Before the demo
 
-- [ ] Cursor: open this repo. In MCP settings, sign in to both project 19767 connections from `.cursor/mcp.json`:
-  - **Iterable Production (read-only)** uses `access=read`. It's for part 1, and it can't change or send anything.
-  - **Iterable Production** uses the default full access. It's for part 2: it builds the journey and sends the proof.
-  - Turn off `iterable-mcp-v2`. It's Iterable's internal endpoint (`boss.prd-itbl.co`, VPN only), not what customers use.
-- [ ] Start a fresh agent chat for part 1 and another for part 2. In the part 1 chat, turn off **Iterable Production** so only the read-only connection is available. In the part 2 chat, turn it back on.
+- [ ] Be on VPN. Part 2 uses Iterable's internal endpoint (`boss.prd-itbl.co`).
+- [ ] Cursor: open this repo. In **Cursor Settings → MCP**, sign in to the connections below, and turn on only the ones for the part you're running.
+
+| Connection | Defined in | URL | Part 1 | Part 2 |
+|---|---|---|---|---|
+| Iterable Production (read-only) | workspace `.cursor/mcp.json` | `app.iterable.com`, 19767, `access=read` | on | off |
+| Iterable Sandbox (boss) | user `~/.cursor/mcp.json` | `boss.prd-itbl.co`, 33820, full access | off | on |
+| Iterable Production (boss) | user `~/.cursor/mcp.json` | `boss.prd-itbl.co`, 19767, full access | off | on |
+| Iterable Production, Iterable Sandbox | workspace `.cursor/mcp.json` | `app.iterable.com` | off | off |
+| `iterable` (API key) | user `~/.cursor/mcp.json` | self-hosted | off | off |
+
+- [ ] **Why part 2 uses the boss connections:** on Dec 8 the interactive journey canvas showed in Cursor only through the boss connections in the user-level config. It didn't show through the `app.iterable.com` connections in the workspace config. On screen, crop out or don't click the `boss.prd-itbl.co` links in Nova's replies.
+- [ ] Start a fresh agent chat for part 1 and another for part 2, switching the connections between them. Sanity check in each chat: "Which Iterable tools do you have?" Part 1 shouldn't list `send_proof`, and part 2 should.
 - [ ] Phone: notifications on for the Iterable test app (`com.iterable.rebeccatestapp`).
 - [ ] Iterable UI open in a tab on the journeys list, filtered to `NBX_`.
-- [ ] Archive every `NBX_J07_FALL_PREMIERE_LAUNCH` draft in the UI first (Nova can't delete journeys). If one exists, Nova edits it in place instead of building a new one, and it skips the "Proceed? (yes/no)" step. Dry-run drafts to archive: Production 3036428; Sandbox 3036401, 3036422, 3036430.
+- [ ] Archive every `NBX_J07_FALL_PREMIERE_LAUNCH` draft in the UI first (Nova can't delete journeys). If one exists, Nova edits it in place instead of building a new one, and it skips the "Proceed? (yes/no)" step. Test drafts to archive: Sandbox 3036635 and Production 3036640. Earlier dry-run drafts are already archived.
 
 ## What's in the project
 
@@ -72,12 +80,40 @@ Expected: no journey references and no campaign send-list usage. Nova says it ca
 
 ## Part 2: Build and stage a tentpole journey in Cursor (12 min)
 
-Open with: "Now I'll build a journey from one sentence. It will be staged, not published. A person on your team decides what goes live."
+Open with: "Now I'll build a journey from a brief. I'll build it in our sandbox project first, check it, then run the same prompt in production. It will be staged, not published. A person on your team decides what goes live."
 
-### Prompt 5: build
+Flow: 5a builds in Sandbox, then a canvas prompt, then 5b checks it. 5c builds in Production, then a canvas prompt. Prompt 6 runs in Production. Each tool call shows its connection name ("in Iterable Sandbox (boss)", "in Iterable Production (boss)"), so the audience sees the project switch.
+
+### Prompt 5a: build in Sandbox
+
+Start the prompt with "In the Iterable Sandbox project: ", then paste the build prompt below.
+
+### Show the canvas (after 5a and after 5c)
+
+Send this as its own message, with the draft ID from the agent's reply:
 
 ```text
-Build a draft journey named NBX_J07_FALL_PREMIERE_LAUNCH for the fall premiere launch. First look up the IDs of static list NBX_L12, push templates NBX_T_T24_PUSH and NBX_T_FOLLOWUP_PUSH, and in-app template NBX_T_APPOPEN_INAPP in this project, and use those IDs. Steps, with these exact names: 1. NBX_J07_ENTRY: list-subscribe trigger on NBX_L12 (the list is loaded 24 hours before the premiere). 2. NBX_J07_T24_PUSH: send NBX_T_T24_PUSH right away. 3. NBX_J07_APPOPEN_INAPP: send NBX_T_APPOPEN_INAPP; it shows the next time the user opens the app. 4. NBX_J07_WAIT_4H: wait 4 hours. 5. NBX_J07_OPENED_CHECK: Yes/No filter on the system event pushOpen (event type pushOpen, not a custom event) whose campaignId equals the campaign ID of NBX_J07_T24_PUSH (its campaign ID, not its node ID). 6. NBX_J07_FOLLOWUP_PUSH: on the No branch only, send NBX_T_FOLLOWUP_PUSH. Save it as a draft, check that it passes validation, and show me the journey canvas. Don't publish.
+Call view_journey_canvas on journey <draft ID> with workflowType Draft. Don't run any other tools.
+```
+
+The canvas only appears when `view_journey_canvas` runs as a step by itself. If the agent runs other tools or commands right after it, Cursor folds them into one collapsed group and the canvas doesn't show. So the build prompt doesn't ask for the canvas; this separate prompt does.
+
+### Prompt 5b: check the Sandbox canvas
+
+```text
+Read-only. On that Sandbox canvas, confirm that NBX_J07_OPENED_CHECK filters on the pushOpen event with the campaign ID of NBX_J07_T24_PUSH, that NBX_J07_FOLLOWUP_PUSH is only on the No branch, and list any validation issues or warnings.
+```
+
+Talk track: "This is the review step your team does in sandbox before anything touches production."
+
+### Prompt 5c: same build in Production
+
+Start the prompt with "That looks right. In the Iterable Production project: ", then paste the same build prompt. Paste the full text rather than saying "do the same", so the agent can't paraphrase it and drop the `pushOpen` wording. Nova should list different IDs this time (list 12155802, templates 28782613, 28782614, 28782620): "Same prompt, and it found the production version of each asset by name." Then send the canvas prompt.
+
+### The build prompt (used in 5a and 5c)
+
+```text
+Build a draft journey named NBX_J07_FALL_PREMIERE_LAUNCH for the fall premiere launch. First look up the IDs of static list NBX_L12, push templates NBX_T_T24_PUSH and NBX_T_FOLLOWUP_PUSH, and in-app template NBX_T_APPOPEN_INAPP in this project, and use those IDs. Steps, with these exact names: 1. NBX_J07_ENTRY: list-subscribe trigger on NBX_L12 (the list is loaded 24 hours before the premiere). 2. NBX_J07_T24_PUSH: send NBX_T_T24_PUSH right away. 3. NBX_J07_APPOPEN_INAPP: send NBX_T_APPOPEN_INAPP; it shows the next time the user opens the app. 4. NBX_J07_WAIT_4H: wait 4 hours. 5. NBX_J07_OPENED_CHECK: Yes/No filter on the system event pushOpen (event type pushOpen, not a custom event) whose campaignId equals the campaign ID of NBX_J07_T24_PUSH (its campaign ID, not its node ID). 6. NBX_J07_FOLLOWUP_PUSH: on the No branch only, send NBX_T_FOLLOWUP_PUSH. Save it as a draft and check that it passes validation. Don't publish.
 ```
 
 The same prompt works in Sandbox (33820) and Production (19767) because it looks up IDs by name. Each wording choice fixes something an earlier dry run got wrong:
@@ -89,15 +125,18 @@ The same prompt works in Sandbox (33820) and Production (19767) because it looks
 Iterable has no "send 24 hours before" step, so the prompt has the list loaded 24 hours ahead instead.
 
 - Nova first lists the IDs it found and the plan, ending "Proceed? (yes/no)". **Read it out**: "It looks up your assets by name, tells me exactly what it will create, and waits for me." Answer `yes`.
-- The agent then shows the journey with `view_journey_canvas`. Point at the canvas audit: it passes validation, and it flags one warning (the in-app step right after the push with no delay). That's intended, since the in-app only shows on the next app open, and it's a good example of the canvas checking the build.
+- On the canvas, point at the audit: it passes validation, and it flags one warning (the in-app step right after the push with no delay). That's intended, since the in-app only shows on the next app open, and it's a good example of the canvas checking the build.
 - Before calling it done, check on the canvas that `NBX_J07_OPENED_CHECK` filters on `pushOpen` with the campaign ID of `NBX_J07_T24_PUSH`. Nova's text summary has been wrong about this before.
-- If the canvas doesn't render inline in Cursor, open the journey link the agent returns. It lands on the draft in Iterable.
+- The Production trigger shows "suppression list test" (8111722). That's expected.
+- If the canvas still doesn't show, check that the canvas prompt ran by itself, then fall back to the draft in the Iterable tab.
 
 ### Prompt 6: preview what's coming for content
 
 ```text
-Show me a preview of the email template NBX_T_CONTENT_EMAIL (template 28782622), then send a proof to my own Iterable address.
+In the Iterable Production project: show me a preview of the email template NBX_T_CONTENT_EMAIL (template 28782622), then send a proof to my own Iterable address.
 ```
+
+Run this on Iterable Production (boss). That connection has full access and has sent the proof successfully. The template exists only in Production.
 
 Dry run Dec 8:
 
@@ -130,5 +169,5 @@ Say plainly: "Preview and proof are email at GA. Push preview isn't available ye
 
 ## After the demo
 
-- Archive the `NBX_J07_FALL_PREMIERE_LAUNCH` draft.
+- Archive the `NBX_J07_FALL_PREMIERE_LAUNCH` drafts in both Sandbox and Production.
 - Optional cleanup: turn off J01, J02, J05 and J06, archive all `NBX_` journeys and the `NBX_P_` campaigns.
