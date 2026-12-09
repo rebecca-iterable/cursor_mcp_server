@@ -38,7 +38,7 @@ Open with: "Everything in this part is read-only, it only uses your coded names,
 Read-only. Summarize push performance for campaigns whose names start with NBX_P_ sent in the last 7 days, Pacific time: sends, delivered, unique opens, and unique open rate per campaign. Chart unique open rate by campaign.
 ```
 
-Expected (dry run Dec 8): four campaigns. SNF, Voice and SNL: 6 sends, 1 unique open, 16.7%. World Cup: 4 sends, 1 unique open, 25%.
+Expected (dry run Dec 8): four campaigns. SNF, Voice and SNL: 6 sends, 1 unique open, 16.7%. World Cup: 4 sends, 1 unique open, 25%. Nova adds that the volume is too low (22 sends, 4 opens) for the open rates to mean much. Use that: "It told me the rates aren't meaningful instead of picking a winner. On your volume, it only calls out differences that are real."
 
 Talk track: "This is real Iterable data at test volume. Iterable counts a push send per device, which is why one person shows as six sends. On your project it's the same question at full scale, without anyone building a report."
 
